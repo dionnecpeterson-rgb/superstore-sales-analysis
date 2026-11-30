@@ -45,7 +45,7 @@ ORDER BY total_profit ASC;
 -- 5. Discount Analysis
 SELECT
   Discount,
-  COUNT(*) AS number_of_orders,
+  COUNT(*) AS number_of_records,
   ROUND(AVG(Profit), 2) AS average_profit,
   ROUND(SUM(Profit), 2) AS total_profit
 FROM `carbon-scene-514701-t9.superstore_analysis.superstore`
