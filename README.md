@@ -1,6 +1,9 @@
 # Superstore Sales Performance Analysis
 
 ## Project Overview
+## Dashboard Preview
+
+![Sales Dashboard](sales-dashboard.png)
 This project analyzes retail sales data from the Sample Superstore dataset to identify sales trends, evaluate profitability, and uncover opportunities for business improvement.
 
 Using Microsoft Excel and Google BigQuery (SQL), I explored product category performance, discount strategies, and regional sales patterns.
