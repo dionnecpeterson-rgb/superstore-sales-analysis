@@ -48,13 +48,5 @@ Using Microsoft Excel and Google BigQuery (SQL), I explored product category per
 - Investigate the Central region's lower profit margin to identify opportunities to improve performance.
 - Continue evaluating Technology and Office Supplies as strong contributors to profitability.
 
-## Project Status
-- [x] Data exploration and validation
-- [x] Excel PivotTable analysis
-- [x] Excel dashboard creation
-- [x] SQL analysis using BigQuery
-- [x] Business insights and recommendations
-- [ ] Final documentation and visualizations
-
 ## Dataset
 Sample Superstore dataset: [Kaggle](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final)
